@@ -1,0 +1,54 @@
+<div class="hoey-home">
+  <div class="hoey-header">
+    <h1>The Hoey Family Genealogy</h1>
+  </div>
+
+  <nav class="hoey-nav">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/irish-roots/">Irish Roots</a></li>
+      <li><a href="/metzenseifen-roots/">Metzenseifen Roots</a></li>
+      <li><a href="/italian-roots/">Italian Roots</a></li>
+      <li><a href="/german-roots/">German Roots</a></li>
+      <li><a href="/mysteries/">Mysteries</a></li>
+      <li><a href="/stories-and-other-stuff/">Stories and Other Stuff</a></li>
+      <li><a href="/photo-album/">Photo Album</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="/whats-new/">What's New</a></li>
+      <li><a href="/acknowledgements/">Acknowledgements</a></li>
+      <li><a href="/site-map/">Site Map</a></li>
+      <li><a href="http://freefind.com/servlet/freefind?id=2288115">Site Search</a></li>
+    </ul>
+  </nav>
+
+  <main class="hoey-main">
+    <h2>Welcome to the Hoey Family Genealogy Site.</h2>
+
+    <p>My name is Thomas Hoey and I have been interested in my family roots since 1993. As a child, I remember hearing stories about my Grandfather, James Hoey. My Mother's family held annual reunions, as well. However, like most children, I wasn't particularly interested in learning more. When I married and had children of my own, I decided to work on the family tree as a project for them. With the help of many <a href="/acknowledgements/">people</a> I have been able to gather the information contained on this web site.</p>
+
+    <p>For information on my Father's family go to <a href="/irish-roots/">Irish Roots</a>. My Mother's family came from a small town in what was then Austria-Hungary called Metzenseifen (although my Grandmother always considered herself German.) For information on this side of the family, go to <a href="/metzenseifen-roots/">Metzenseifen Roots</a>.</p>
+
+    <p>My wife's paternal ancestors came from the small town of Campolieto in the Campobasso province of Italy. For this branch go to <a href="/italian-roots/">Italian Roots</a>. Her maternal ancestors came from various places in Germany and settled in the town of McKeesport, PA: <a href="/german-roots/">German Roots</a>.</p>
+
+    <p>As with most genealogy projects, I have run into some dead ends. This information can be found at <a href="/mysteries/">The Hoey Family Mysteries</a>. Feel free to help me break down a few brick walls.</p>
+
+    <p>This site is dedicated to my children. I hope some day they will find an interest in their ancestors and look back on them with the same pride that I do - they were fascinating people.</p>
+
+    <p>If you see something that interests you or if you would like further information on any particular branch of the family, <i>please</i> let me know. If you have more information about a branch of the family tree or photos you would like to share, please <a href="/contact/">contact me</a>.</p>
+
+    <p>Please check back soon.</p>
+
+    <div class="footer-note">
+      <img src="REPLACE-WITH-WORDPRESS-MEDIA-URL-FOR-207692.jpg" alt="Hoey Family Group Photo" class="family-photo">
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+      <img src="REPLACE-WITH-WORDPRESS-MEDIA-URL-FOR-pvt3.jpg" alt="Keep Private Data" class="privacy-image">
+      <p><b>No information on living people is included on this site.</b></p>
+    </div>
+  </main>
+
+  <div class="hoey-footer">
+    <p>&copy; 2026 The Hoey Family Genealogy Site</p>
+  </div>
+</div>

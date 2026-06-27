@@ -1,0 +1,97 @@
+/* Hoey Family Genealogy homepage styles */
+.hoey-home {
+  font-family: 'Times New Roman', Times, serif;
+  line-height: 1.6;
+  color: #000000;
+}
+
+.hoey-home .hoey-header {
+  background: #355E3B;
+  color: #ffffff;
+  padding: 1rem;
+  text-align: center;
+}
+
+.hoey-home .hoey-header h1 {
+  margin: 0;
+}
+
+.hoey-home .hoey-nav {
+  background: #cccc99;
+  padding: 5px;
+  border-bottom: 2px solid #355E3B;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.hoey-home .hoey-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.hoey-home .hoey-nav a {
+  text-decoration: none;
+  color: #355E3B;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.hoey-home .hoey-nav a:hover {
+  text-decoration: underline;
+  color: #000000;
+}
+
+.hoey-home .hoey-main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.hoey-home .hoey-main h2 {
+  color: #355E3B;
+  border-bottom: 2px solid #355E3B;
+  padding-bottom: 10px;
+}
+
+.hoey-home .hoey-main a {
+  color: #355E3B;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.hoey-home .hoey-main a:hover {
+  text-decoration: underline;
+}
+
+.hoey-home .footer-note {
+  text-align: center;
+  margin-top: 30px;
+  font-weight: bold;
+}
+
+.hoey-home .family-photo {
+  max-width: 50%;
+  height: auto;
+  margin-top: 15px;
+  border: 1px solid #333333;
+}
+
+.hoey-home .privacy-image {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.hoey-home .hoey-footer {
+  background: #333333;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+}
